@@ -18,5 +18,6 @@ Memorization can be achieved effectively using cross-product transformations ove
 
 Cross-product transformations are effective for memorization but have a drawback—they do not generalize well to query-item feature pairs that have not appeared in the training data. Suppose the training data includes instances where users have installed Netflix and were shown Pandora, leading to a memorized pattern. Now, if there's a new user who installed Netflix but hasn't been shown Pandora (an unseen combination), the model, relying solely on cross-product transformations, may struggle to generalize and predict the outcome accurately for this new scenario. In essence, while memorization helps the model capture specific patterns from the training data, the limitation arises when it encounters unseen combinations during prediction. The model might not effectively generalize to new, diverse scenarios that were not well-represented in the training data. 
 
-**high-dimensional categorical features**
+**High-dimensional categorical features**
+
 The term "high-dimensional" in this context refers to categorical features that have a large number of possible categories. For instance, a feature like "user ID" or "product ID" in a dataset with many users or products can be considered high-dimensional if there are a large number of unique IDs.
