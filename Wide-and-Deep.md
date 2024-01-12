@@ -21,3 +21,16 @@ Cross-product transformations are effective for memorization but have a drawback
 **High-dimensional categorical features**
 
 The term "high-dimensional" in this context refers to categorical features that have a large number of possible categories. For instance, a feature like "user ID" or "product ID" in a dataset with many users or products can be considered high-dimensional if there are a large number of unique IDs.
+
+**Why Wide and Deep can help with Diversity?**
+1. Deep part combines content information and collaborative filtering, embedding can capture similarity and differences.
+2. Ensemble, join training, different models give more diverse results
+3. More feature set to support diversity
+4. Use diversity metrics to guide the model
+
+* In the recommender systems literature, collaborative deep learning has been explored by coupling deep learning for content information and collaborative filtering (CF) for the ratings matrix
+* The wide and deep learning framework is effective for handling diversity by combining memorization of specific patterns with generalization to diverse and unseen situations.
+* Diversifying the feature set allows the model to consider a wide range of characteristics, promoting diversity in recommendations. These features could represent various aspects of the products, such as category, price range, popularity, or any other relevant attribute.
+* Use embeddings for product representations. Embeddings can capture semantic relationships between products, allowing the model to understand similarities and differences.
+* Combine predictions from multiple models or algorithms. Ensemble methods, such as blending recommendations from content-based and collaborative filtering models, can enhance diversity.
+* Use diversity metrics to evaluate the effectiveness of your ranking algorithm. Metrics such as coverage, novelty, and intra-list diversity can provide insights into how well the system is promoting diverse recommendations.
