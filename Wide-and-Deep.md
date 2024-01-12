@@ -67,3 +67,5 @@ Experiment with Ensemble Models:
 Explore the use of **ensemble model**s where predictions from multiple wide and deep models are combined. Ensemble methods can enhance the robustness of the model and contribute to diverse recommendations.
 
 In summary, the wide and deep learning framework can be a powerful tool for supporting <query, Product> ranking and diversity. Its ability to capture both memorization and generalization patterns makes it well-suited for personalized yet diverse recommendation scenarios. Experimentation and tuning with respect to diversity metrics are important to achieve the desired balance in recommendation diversity.
+
+**FTRL (Follow-the-regularized-leader)** with L1 regularization is used for the linear, wide component of the model, emphasizing memorization of specific feature interactions. On the other hand, AdaGrad is applied to the deep component, adjusting the learning rates for the parameters in the neural network, allowing for efficient training on sparse and diverse data. These optimization techniques contribute to the overall effectiveness and training stability of the wide and deep model in the context of your experiments.
