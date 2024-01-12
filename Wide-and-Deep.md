@@ -34,3 +34,8 @@ The term "high-dimensional" in this context refers to categorical features that 
 * Use embeddings for product representations. Embeddings can capture semantic relationships between products, allowing the model to understand similarities and differences.
 * Combine predictions from multiple models or algorithms. Ensemble methods, such as blending recommendations from content-based and collaborative filtering models, can enhance diversity.
 * Use diversity metrics to evaluate the effectiveness of your ranking algorithm. Metrics such as coverage, novelty, and intra-list diversity can provide insights into how well the system is promoting diverse recommendations.
+
+**Diversity Metrics**
+1. Unique item coverage, unique item coverage in the top-K recommendations
+2. Intra-List Diversity: Measures the diversity within a single recommendation list
+3. Novelty: Encourages the system to introduce users to new and previously unseen items
