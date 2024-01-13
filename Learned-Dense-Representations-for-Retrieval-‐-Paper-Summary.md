@@ -1,5 +1,6 @@
 ### Text Ranking
 Pretrained Transformers for Text Ranking: BERT and Beyond
+https://arxiv.org/pdf/2010.06467.pdf
 https://aclanthology.org/2021.naacl-tutorials.1.pdf
 
 ### MT-DNN
