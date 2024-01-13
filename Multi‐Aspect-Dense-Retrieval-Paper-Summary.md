@@ -1,4 +1,4 @@
-BiBert: https://github.com/beir-cellar/beir
+BEIR (a heterogeneous benchmark containing diverse IR tasks): https://github.com/beir-cellar/beir
 
 MTBert: https://github.com/ABaldrati/MT-BERT
 
