@@ -1,6 +1,8 @@
 ### Related Papers and Github Repositories
 Wide and deep for recommender system: https://arxiv.org/pdf/1606.07792.pdf
 
+Deep Neural Networks for YouTube Recommendations: https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45530.pdf
+
 Deep Learning Recommendation Model for Personalization and Recommendation Systems: https://arxiv.org/pdf/1906.00091.pdf
 
 https://github.com/jrzaurin/pytorch-widedeep/tree/master
