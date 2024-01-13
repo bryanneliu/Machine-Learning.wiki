@@ -6,6 +6,7 @@ Reproducibility Analysis and Enhancements for multi-aspect dense retriever with 
 
 https://github.com/texttron/tevatron
 https://github.com/sunxiaojie99/Reproducibility-for-MADRAL
+https://github.com/sunxiaojie99/Reproducibility-for-MADRAL/blob/main/src/tevatron/modeling/madr.py
 
 ### How 
 Explicitly represent multiple aspects using one embedding per aspect. 
