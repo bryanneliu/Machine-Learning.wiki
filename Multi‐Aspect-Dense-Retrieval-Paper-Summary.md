@@ -1,12 +1,12 @@
 BEIR (a heterogeneous benchmark containing diverse IR tasks): https://github.com/beir-cellar/beir
 
-### MT-BERT
+### MT-BERT (baseline, v1)
 MT-BERT: Fine-tuning BERT for Downstream Tasks Using
 Multi-Task Learning: https://web.stanford.edu/class/cs224n/final-reports/final-report-169730024.pdf
 
 MTBert: https://github.com/ABaldrati/MT-BERT
 
-### Multi-aspect dense retrieval
+### Multi-aspect dense retrieval (v2)
 Multi-Aspect Dense Retrieval: https://dl.acm.org/doi/pdf/10.1145/3534678.3539137
 
 A Multi-Granularity-Aware Aspect Learning Model for Multi-Aspect Dense Retrieval: https://arxiv.org/pdf/2312.02538.pdf
