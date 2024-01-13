@@ -1,4 +1,7 @@
 Wide and deep for recommender system: https://arxiv.org/pdf/1606.07792.pdf
+
+Deep Learning Recommendation Model for Personalization and Recommendation Systems: https://arxiv.org/pdf/1906.00091.pdf
+
 https://github.com/jrzaurin/pytorch-widedeep/tree/master
 
 **However, deep neural networks with embeddings can over-generalize and recommend less relevant items when the user-item interactions are sparse and high-rank.**
