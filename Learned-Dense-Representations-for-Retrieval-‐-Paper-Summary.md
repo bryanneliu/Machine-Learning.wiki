@@ -2,11 +2,12 @@ Pretrained Transformers for Text Ranking: BERT and Beyond
 https://aclanthology.org/2021.naacl-tutorials.1.pdf
 
 ### MT-BERT (baseline, v1)
+Multi-Task Deep Neural Networks for Natural Language Understanding: https://arxiv.org/pdf/1901.11504.pdf
+
+MTBert: https://github.com/ABaldrati/MT-BERT
+
 MT-BERT: Fine-tuning BERT for Downstream Tasks Using
 Multi-Task Learning: https://web.stanford.edu/class/cs224n/final-reports/final-report-169730024.pdf
-
-Multi-Task Deep Neural Networks for Natural Language Understanding: https://arxiv.org/pdf/1901.11504.pdf
-MTBert: https://github.com/ABaldrati/MT-BERT
 
 ### Multi-aspect dense retrieval (v2)
 Multi-Aspect Dense Retrieval: https://dl.acm.org/doi/pdf/10.1145/3534678.3539137
