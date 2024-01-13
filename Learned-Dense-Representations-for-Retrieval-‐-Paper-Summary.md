@@ -1,4 +1,5 @@
-BEIR (a heterogeneous benchmark containing diverse IR tasks): https://github.com/beir-cellar/beir
+Pretrained Transformers for Text Ranking: BERT and Beyond
+https://aclanthology.org/2021.naacl-tutorials.1.pdf
 
 ### MT-BERT (baseline, v1)
 MT-BERT: Fine-tuning BERT for Downstream Tasks Using
@@ -17,8 +18,10 @@ https://github.com/texttron/tevatron
 https://github.com/sunxiaojie99/Reproducibility-for-MADRAL
 https://github.com/sunxiaojie99/Reproducibility-for-MADRAL/blob/main/src/tevatron/modeling/madr.py
 
-### Pretrained Transformers for Text Ranking: BERT and Beyond
-https://aclanthology.org/2021.naacl-tutorials.1.pdf
+### Benchmark for IR tasks
+BEIR (a heterogeneous benchmark containing diverse IR tasks): https://github.com/beir-cellar/beir
+
+### Pretrained Transformers for Text Ranking
 * The goal of text ranking is to generate an ordered list of texts retrieved from a corpus in response to a query for a particular task.
 * Two categories of techniques: transformer models that perform reranking in multi-stage ranking architectures and learned dense representations that perform ranking directly
 * The most straightforward application of transformers to text ranking is to convert the task into a text classification problem, and then sort the texts to be ranked based on the probability that each item belongs to the relevant class.
