@@ -10,6 +10,8 @@ Multi-Task Deep Neural Networks for Natural Language Understanding: https://arxi
 
 MTBert: https://github.com/ABaldrati/MT-BERT
 
+MtBERT: Aspect prediction task is useful for the retrieval task. The models that jointly learn the two types of tasks could capture commonality from both and generalize better.
+
 MT-BERT: Fine-tuning BERT for Downstream Tasks Using
 Multi-Task Learning: https://web.stanford.edu/class/cs224n/final-reports/final-report-169730024.pdf
 
