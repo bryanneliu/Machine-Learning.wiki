@@ -4,6 +4,7 @@ BEIR (a heterogeneous benchmark containing diverse IR tasks): https://github.com
 MT-BERT: Fine-tuning BERT for Downstream Tasks Using
 Multi-Task Learning: https://web.stanford.edu/class/cs224n/final-reports/final-report-169730024.pdf
 
+Multi-Task Deep Neural Networks for Natural Language Understanding: https://arxiv.org/pdf/1901.11504.pdf
 MTBert: https://github.com/ABaldrati/MT-BERT
 
 ### Multi-aspect dense retrieval (v2)
@@ -12,7 +13,6 @@ Multi-Aspect Dense Retrieval: https://dl.acm.org/doi/pdf/10.1145/3534678.3539137
 A Multi-Granularity-Aware Aspect Learning Model for Multi-Aspect Dense Retrieval: https://arxiv.org/pdf/2312.02538.pdf
 
 Reproducibility Analysis and Enhancements for multi-aspect dense retriever with aspect learning: https://arxiv.org/abs/2401.03648
-
 https://github.com/texttron/tevatron
 https://github.com/sunxiaojie99/Reproducibility-for-MADRAL
 https://github.com/sunxiaojie99/Reproducibility-for-MADRAL/blob/main/src/tevatron/modeling/madr.py
