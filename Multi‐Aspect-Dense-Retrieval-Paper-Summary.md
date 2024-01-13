@@ -22,3 +22,5 @@ https://aclanthology.org/2021.naacl-tutorials.1.pdf
 * One key limitation of BERT is its inability to handle long input sequences and hence difficulty in ranking texts beyond a certain length. As with multi-stage ranking architectures, limitations on text length and effectiveness–efficiency tradeoffs are important considerations. 
 * It becomes increasingly difficult to accurately capture the semantics of longer
 texts with fixed-sized representations
+* At a high level, there are three current approaches: apply existing transformer models with minimal modifications, adapt existing transformer models, perhaps adding additional architectural elements, and redesign transformer-based architectures from scratch.
+* For text ranking, is the simple answer to build bigger models? Probably not, since ranking has important differences with many traditional NLP tasks. But if not, what are the evolving roles of zero-shot learning, distant supervision, transfer learning, domain adaptation, data augmentation, and task specific fine-tuning?
